@@ -1,4 +1,4 @@
-# ViewEmployee form
+# ViewEmployee control
 
 Displays employee info in as card.
 ***
