@@ -1,6 +1,6 @@
 # Welcome to the R7.University wiki!
 
-## Module online help
+## Modules
 
 - [[Employee Module]]
 - [[EmployeeList Module]]
