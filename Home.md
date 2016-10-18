@@ -2,7 +2,7 @@
 
 ## Modules
 
-- [[Employee]]
+- [[Home:Employee]]
 - [[EmployeeList]]
 - [[EmployeeDirectory]]
 - [[Division]]
