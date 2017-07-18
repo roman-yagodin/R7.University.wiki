@@ -10,3 +10,7 @@
 - [[EduProgramDirectory Module]]
 - [[EduProgramProfileDirectory Module]]
 - [[Launchpad Module]]
+
+## Документация на русском
+
+- [[Управление документами (редакторы факультетов)]]
