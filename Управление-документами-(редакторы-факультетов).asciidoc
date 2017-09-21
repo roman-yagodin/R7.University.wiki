@@ -1,4 +1,11 @@
 = Основные операции
+:imagesdir: images
+:experimental:
+:toc: preamble
+:toc-title: pass:[<b>Содержание</b>]
+ifdef::env-github[]
+:tip-caption: :bulb:
+endif::[]
 
 == 1. Размещение нового документа
 
